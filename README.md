@@ -17,3 +17,5 @@ For example, to select the project and output directory:
 ```sh
 basalt plugin build --project ExamplePlugin.csproj --output publish
 ```
+
+# test
